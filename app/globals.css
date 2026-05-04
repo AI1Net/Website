@@ -1,0 +1,236 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Neobrutalism + Y2K Retro Theme */
+:root {
+  --background: oklch(0.98 0.01 85);
+  --foreground: oklch(0.15 0.02 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.02 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.02 260);
+  --primary: oklch(0.65 0.28 330);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.85 0.18 85);
+  --secondary-foreground: oklch(0.15 0.02 260);
+  --muted: oklch(0.95 0.01 85);
+  --muted-foreground: oklch(0.45 0.02 260);
+  --accent: oklch(0.75 0.2 195);
+  --accent-foreground: oklch(0.15 0.02 260);
+  --destructive: oklch(0.6 0.25 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.15 0.02 260);
+  --input: oklch(0.15 0.02 260);
+  --ring: oklch(0.65 0.28 330);
+  --chart-1: oklch(0.65 0.28 330);
+  --chart-2: oklch(0.75 0.2 195);
+  --chart-3: oklch(0.85 0.18 85);
+  --chart-4: oklch(0.7 0.25 145);
+  --chart-5: oklch(0.6 0.25 25);
+  --radius: 0rem;
+
+  /* Custom Y2K colors */
+  --neon-pink: oklch(0.65 0.28 330);
+  --electric-cyan: oklch(0.75 0.2 195);
+  --lime-pop: oklch(0.85 0.25 130);
+  --sunset-orange: oklch(0.75 0.2 50);
+
+  --sidebar: oklch(0.98 0.01 85);
+  --sidebar-foreground: oklch(0.15 0.02 260);
+  --sidebar-primary: oklch(0.65 0.28 330);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.95 0.01 85);
+  --sidebar-accent-foreground: oklch(0.15 0.02 260);
+  --sidebar-border: oklch(0.15 0.02 260);
+  --sidebar-ring: oklch(0.65 0.28 330);
+}
+
+.dark {
+  --background: oklch(0.12 0.02 260);
+  --foreground: oklch(0.98 0.01 85);
+  --card: oklch(0.18 0.02 260);
+  --card-foreground: oklch(0.98 0.01 85);
+  --popover: oklch(0.18 0.02 260);
+  --popover-foreground: oklch(0.98 0.01 85);
+  --primary: oklch(0.75 0.28 330);
+  --primary-foreground: oklch(0.12 0.02 260);
+  --secondary: oklch(0.25 0.02 260);
+  --secondary-foreground: oklch(0.98 0.01 85);
+  --muted: oklch(0.22 0.02 260);
+  --muted-foreground: oklch(0.65 0.01 85);
+  --accent: oklch(0.65 0.2 195);
+  --accent-foreground: oklch(0.12 0.02 260);
+  --destructive: oklch(0.55 0.25 25);
+  --destructive-foreground: oklch(0.98 0.01 85);
+  --border: oklch(0.4 0.02 260);
+  --input: oklch(0.4 0.02 260);
+  --ring: oklch(0.75 0.28 330);
+
+  --neon-pink: oklch(0.75 0.28 330);
+  --electric-cyan: oklch(0.65 0.2 195);
+  --lime-pop: oklch(0.8 0.25 130);
+  --sunset-orange: oklch(0.7 0.2 50);
+
+  --sidebar: oklch(0.15 0.02 260);
+  --sidebar-foreground: oklch(0.98 0.01 85);
+  --sidebar-primary: oklch(0.75 0.28 330);
+  --sidebar-primary-foreground: oklch(0.12 0.02 260);
+  --sidebar-accent: oklch(0.22 0.02 260);
+  --sidebar-accent-foreground: oklch(0.98 0.01 85);
+  --sidebar-border: oklch(0.4 0.02 260);
+  --sidebar-ring: oklch(0.75 0.28 330);
+}
+
+@theme inline {
+  --font-sans: "Space Grotesk", "Space Grotesk Fallback";
+  --font-mono: "JetBrains Mono", "JetBrains Mono Fallback";
+  --font-display: "Archivo Black", "Archivo Black Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-neon-pink: var(--neon-pink);
+  --color-electric-cyan: var(--electric-cyan);
+  --color-lime-pop: var(--lime-pop);
+  --color-sunset-orange: var(--sunset-orange);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Neobrutalism utilities */
+.neo-border {
+  @apply border-3 border-foreground;
+}
+
+.neo-shadow {
+  box-shadow: 4px 4px 0px 0px var(--foreground);
+}
+
+.neo-shadow-sm {
+  box-shadow: 2px 2px 0px 0px var(--foreground);
+}
+
+.neo-shadow-lg {
+  box-shadow: 6px 6px 0px 0px var(--foreground);
+}
+
+.neo-shadow-primary {
+  box-shadow: 4px 4px 0px 0px var(--primary);
+}
+
+.neo-shadow-accent {
+  box-shadow: 4px 4px 0px 0px var(--accent);
+}
+
+.neo-hover {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.neo-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--foreground);
+}
+
+.neo-hover:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--foreground);
+}
+
+/* Y2K scanline effect */
+.scanlines {
+  position: relative;
+}
+
+.scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+}
+
+/* Retro grid pattern */
+.retro-grid {
+  background-image: linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Pixel border */
+.pixel-border {
+  border: 4px solid var(--foreground);
+  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Crect width='2' height='2' fill='%23000'/%3E%3Crect x='2' width='2' height='2' fill='%23000'/%3E%3Crect x='4' width='2' height='2' fill='transparent'/%3E%3Crect y='2' width='2' height='2' fill='%23000'/%3E%3Crect x='2' y='2' width='2' height='2' fill='transparent'/%3E%3Crect x='4' y='2' width='2' height='2' fill='%23000'/%3E%3Crect y='4' width='2' height='2' fill='transparent'/%3E%3Crect x='2' y='4' width='2' height='2' fill='%23000'/%3E%3Crect x='4' y='4' width='2' height='2' fill='%23000'/%3E%3C/svg%3E")
+    2 stretch;
+}
+
+/* Text glow effect */
+.text-glow {
+  text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+  border: 2px solid var(--border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border: 2px solid var(--border);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
